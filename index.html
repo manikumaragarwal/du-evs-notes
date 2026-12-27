@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DU EVS Short Notes — AEC-I (Theory into Practice I &amp; II)</title>
-  <meta name="description" content="Quick, exam-ready revision notes for University of Delhi Environmental Science: Theory into Practice (I & II), AEC-I under UGCF 2022." />
+  <title>DU EVS Year 2 Notes — AEC-I (Units 5–7)</title>
+  <meta name="description" content="Detailed yet quick-to-study revision notes for University of Delhi Environmental Science Year 2 (Units 5, 6 & 7) under UGCF 2022." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -14,9 +14,9 @@
   <header class="site-header">
     <div class="container header-inner">
       <div class="brand">
-        <span class="badge">DU • AEC-I • UGCF 2022</span>
+        <span class="badge">DU • AEC-I • Year 2 • UGCF 2022</span>
         <h1>Environmental Science<span class="accent">.</span></h1>
-        <p class="subtitle">Short revision notes for <em>Theory into Practice (I &amp; II)</em> — Units 1–7</p>
+        <p class="subtitle">Exam-ready revision notes for <strong>Year 2 (Units 5, 6 &amp; 7)</strong> — Policy, Biodiversity &amp; Communities</p>
       </div>
       <div class="header-actions">
         <button id="themeToggle" class="btn btn-ghost" type="button" aria-label="Toggle dark mode" title="Toggle theme">
@@ -30,10 +30,10 @@
 
     <div class="progress-wrap container">
       <div class="progress-meta">
-        <span>Revision progress</span>
-        <span id="progressText">0 / 7 units revised</span>
+        <span>Year 2 revision progress</span>
+        <span id="progressText">0 / 3 units revised</span>
       </div>
-      <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0">
+      <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0">
         <div id="progressFill" class="progress-fill"></div>
       </div>
     </div>
@@ -42,9 +42,10 @@
   <nav class="toolbar" aria-label="Study filters">
     <div class="container toolbar-inner">
       <div class="tabs" role="tablist">
-        <button class="tab active" data-filter="all" role="tab" aria-selected="true">All Units</button>
-        <button class="tab" data-filter="year1" role="tab" aria-selected="false">Year 1 (U1–U4)</button>
-        <button class="tab" data-filter="year2" role="tab" aria-selected="false">Year 2 (U5–U7)</button>
+        <button class="tab active" data-filter="all" role="tab" aria-selected="true">All (U5–U7)</button>
+        <button class="tab" data-filter="unit-5" role="tab" aria-selected="false">Unit 5</button>
+        <button class="tab" data-filter="unit-6" role="tab" aria-selected="false">Unit 6</button>
+        <button class="tab" data-filter="unit-7" role="tab" aria-selected="false">Unit 7</button>
         <button class="tab" data-filter="tables" role="tab" aria-selected="false">Acts &amp; Treaties</button>
         <button class="tab" data-filter="flashcards" role="tab" aria-selected="false">Flashcards</button>
       </div>
@@ -59,235 +60,245 @@
     <section class="snapshot card" data-section="overview">
       <div class="snapshot-grid">
         <div>
-          <span class="mini-label">Year 1 (Units 1–4)</span>
+          <span class="mini-label">Course Weightage</span>
           <strong>2 Credits</strong>
-          <p>1 Theory (1 hr) + 1 Practical (2 hr)</p>
+          <p>1 Credit Theory (1 hr exam) + 1 Credit Practical (2 hr internal)</p>
         </div>
         <div>
-          <span class="mini-label">Year 2 (Units 5–7)</span>
-          <strong>2 Credits</strong>
-          <p>1 Theory (1 hr) + 1 Practical (2 hr)</p>
+          <span class="mini-label">Syllabus Scope</span>
+          <strong>Units 5, 6 &amp; 7</strong>
+          <p>21 Lectures + 23 Practical/Outreach Activities</p>
         </div>
         <div>
-          <span class="mini-label">Assessment</span>
-          <strong>Exam + Internal</strong>
-          <p>Written semester exam + field/project report</p>
+          <span class="mini-label">High-Yield Areas</span>
+          <strong>Acts, IUCN &amp; Movements</strong>
+          <p>1972–2006 Acts, Global Treaties, In/Ex-situ, NGT &amp; Case Studies</p>
         </div>
       </div>
     </section>
 
     <div id="unitsContainer">
-      <!-- Year 1 -->
-      <div class="year-heading" data-year="year1">
-        <h2>Year 1 — Units 1 to 4</h2>
-        <span class="year-pill">Foundations, Resources &amp; Pollution</span>
-      </div>
-
-      <article class="card unit-card" id="unit-1" data-year="year1">
-        <div class="unit-header">
-          <div>
-            <span class="unit-tag">Unit 1 • 2L + 3P</span>
-            <h3>Introduction to Environmental Studies</h3>
-          </div>
-          <label class="revised-toggle">
-            <input type="checkbox" class="unit-check" data-unit="1" />
-            <span>Revised</span>
-          </label>
-        </div>
-        <ul class="notes-list">
-          <li><strong>Multidisciplinary nature:</strong> Draws from biology, chemistry, physics, economics, sociology, law, and ethics.</li>
-          <li><strong>4 Components of Environment:</strong>
-            <div class="pill-grid">
-              <div class="mini-card"><strong>Atmosphere</strong><span>Layer of gases surrounding Earth</span></div>
-              <div class="mini-card"><strong>Hydrosphere</strong><span>All water: oceans, rivers, lakes, groundwater, ice</span></div>
-              <div class="mini-card"><strong>Lithosphere</strong><span>Solid outer crust: rocks, soil, minerals</span></div>
-              <div class="mini-card"><strong>Biosphere</strong><span>Zone of life where the other three interact</span></div>
-            </div>
-          </li>
-          <li><strong>Sustainability &amp; Sustainable Development:</strong> Meeting present needs without compromising future generations' ability to meet theirs — balancing environment, economy, and society.</li>
-          <li><strong>Brief history of environmentalism:</strong> Evolution from early conservation to modern activism, global summits, and policy frameworks.</li>
-        </ul>
-      </article>
-
-      <article class="card unit-card" id="unit-2" data-year="year1">
-        <div class="unit-header">
-          <div>
-            <span class="unit-tag">Unit 2 • 6L + 6P</span>
-            <h3>Ecosystems</h3>
-          </div>
-          <label class="revised-toggle">
-            <input type="checkbox" class="unit-check" data-unit="2" />
-            <span>Revised</span>
-          </label>
-        </div>
-        <ul class="notes-list">
-          <li><strong>Definition:</strong> Functional unit where <strong>biotic</strong> (plants, animals, microbes) and <strong>abiotic</strong> (light, water, soil, temperature) components interact.</li>
-          <li><strong>Functions of Ecosystem:</strong>
-            <ul class="sub-list">
-              <li><strong>Physical:</strong> One-way energy flow (Sun → producers → consumers → decomposers).</li>
-              <li><strong>Biological:</strong> Food chains, food webs, and ecological succession (gradual species replacement).</li>
-              <li><strong>Biogeochemical:</strong> Nutrient cycling (carbon, nitrogen, water, phosphorus).</li>
-            </ul>
-          </li>
-          <li><strong>Core concepts:</strong> <strong>Productivity</strong> (gross vs. net rate of biomass/energy generation), <strong>Ecological pyramids</strong> (number, biomass, energy — energy pyramid is always upright), and <strong>Homeostasis</strong> (self-regulation &amp; balance).</li>
-          <li><strong>Types of ecosystems:</strong> Terrestrial (<em>Tundra, Forest, Grassland, Desert</em>) and Aquatic (<em>Ponds, Streams, Lakes, Rivers, Oceans, Estuaries</em>).</li>
-          <li><strong>4 Ecosystem Services:</strong>
-            <div class="pill-grid">
-              <div class="mini-card"><strong>Provisioning</strong><span>Food, water, timber, fuel</span></div>
-              <div class="mini-card"><strong>Regulating</strong><span>Climate, flood control, pollination</span></div>
-              <div class="mini-card"><strong>Cultural</strong><span>Recreation, spiritual &amp; aesthetic value</span></div>
-              <div class="mini-card"><strong>Supporting</strong><span>Nutrient cycling, soil formation, photosynthesis</span></div>
-            </div>
-          </li>
-          <li><strong>Preservation &amp; Restoration:</strong> Protecting intact habitats and rebuilding degraded ecosystems.</li>
-        </ul>
-      </article>
-
-      <article class="card unit-card" id="unit-3" data-year="year1">
-        <div class="unit-header">
-          <div>
-            <span class="unit-tag">Unit 3 • 8L + 6P</span>
-            <h3>Natural Resources</h3>
-          </div>
-          <label class="revised-toggle">
-            <input type="checkbox" class="unit-check" data-unit="3" />
-            <span>Revised</span>
-          </label>
-        </div>
-        <ul class="notes-list">
-          <li><strong>Land resources:</strong> Minerals, soil, crops, forest products, medicinal plants, livelihoods. <em>Threats:</em> land-use change, degradation, soil erosion, desertification, deforestation, mining, large dams (displacing tribal communities &amp; fragmenting habitats).</li>
-          <li><strong>Water resources:</strong> Surface &amp; groundwater (natural and man-made). <em>Issues:</em> over-exploitation, floods, droughts, inter-state &amp; international conflicts.</li>
-          <li><strong>Energy resources:</strong>
-            <ul class="sub-list">
-              <li><strong>Non-renewable:</strong> Coal, petroleum, natural gas (finite, high energy density, polluting).</li>
-              <li><strong>Renewable / Alternate:</strong> Solar, wind, hydro, biogas, agro-residues (biomass).</li>
-            </ul>
-          </li>
-        </ul>
-        <div class="callout">
-          <strong>Key Indian Case Studies (One-Liners)</strong>
-          <ul class="sub-list">
-            <li><strong>National Solar Mission:</strong> Flagship push to scale solar power in India.</li>
-            <li><strong>Cauvery Water Conflict:</strong> Inter-state water-sharing dispute (primarily Karnataka &amp; Tamil Nadu).</li>
-            <li><strong>Sardar Sarovar Dam:</strong> Major Narmada river dam sparking displacement &amp; ecological debates.</li>
-            <li><strong>Chipko Movement (Uttarakhand):</strong> Villagers hugged trees to stop deforestation.</li>
-            <li><strong>Appiko Movement (Karnataka):</strong> Southern counterpart protecting Western Ghats forests.</li>
-            <li><strong>Tarun Bharat Sangh (Rajasthan):</strong> Community rainwater harvesting (<em>johads</em>) reviving dried rivers.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="card unit-card" id="unit-4" data-year="year1">
-        <div class="unit-header">
-          <div>
-            <span class="unit-tag">Unit 4 • 8L + 6P</span>
-            <h3>Environmental Pollution</h3>
-          </div>
-          <label class="revised-toggle">
-            <input type="checkbox" class="unit-check" data-unit="4" />
-            <span>Revised</span>
-          </label>
-        </div>
-        <ul class="notes-list">
-          <li><strong>5 Pollution Types:</strong> Air, Water, Soil, Thermal, and Noise (know causes, effects, controls, and air/water quality standards).</li>
-          <li><strong>Air Pollutants:</strong>
-            <ul class="sub-list">
-              <li><strong>Primary:</strong> Emitted directly (CO, SO₂, NOₓ, particulate matter).</li>
-              <li><strong>Secondary:</strong> Formed by atmospheric reactions (ground-level O₃, acid rain, photochemical smog).</li>
-            </ul>
-          </li>
-          <li><strong>Nuclear hazards:</strong> Ionizing radiation from power plants/waste → DNA damage, cancer, long-term contamination.</li>
-          <li><strong>Solid waste management:</strong> Urban, industrial, hazardous, and e-waste → <strong>Segregate</strong> (biodegradable / recyclable / hazardous) → Reduce, Reuse, Recycle, Compost/Vermicompost, safe disposal.</li>
-        </ul>
-        <div class="callout">
-          <strong>Key Pollution Case Studies</strong>
-          <ul class="sub-list">
-            <li><strong>Ganga Action Plan (GAP):</strong> Programme to curb sewage &amp; industrial pollution in the Ganga.</li>
-            <li><strong>Delhi Air Pollution:</strong> Severe PM2.5/PM10 &amp; winter smog creating public health crises.</li>
-            <li><strong>Plastic Waste Management Rules:</strong> Regulations curbing single-use plastics and improving recycling.</li>
-            <li><strong>Bhopal Gas Tragedy (1984):</strong> Toxic MIC gas leak at Union Carbide plant causing massive casualties.</li>
-          </ul>
-        </div>
-      </article>
-
-      <!-- Year 2 -->
       <div class="year-heading" data-year="year2">
-        <h2>Year 2 — Units 5 to 7</h2>
-        <span class="year-pill">Policy, Biodiversity &amp; Communities</span>
+        <h2>Year 2 — Detailed Short Notes</h2>
+        <span class="year-pill">Weeks 1–15 • Units 5, 6 &amp; 7</span>
       </div>
 
-      <article class="card unit-card" id="unit-5" data-year="year2">
+      <!-- UNIT 5 -->
+      <article class="card unit-card" id="unit-5" data-unit-id="unit-5">
         <div class="unit-header">
           <div>
-            <span class="unit-tag">Unit 5 • 7L + 8P</span>
-            <h3>Global Environmental Issues &amp; Policies</h3>
+            <span class="unit-tag">Unit 5 • 7 Lectures + 8 Practicals • Weeks 5–9</span>
+            <h3>Global Environmental Issues and Policies</h3>
           </div>
           <label class="revised-toggle">
             <input type="checkbox" class="unit-check" data-unit="5" />
             <span>Revised</span>
           </label>
         </div>
+
         <ul class="notes-list">
-          <li><strong>Major Global Issues:</strong> Climate change, global warming (greenhouse effect), ozone layer depletion (CFCs), and acid rain (SO₂/NOₓ) → harms human health, biodiversity, agriculture, and global economy.</li>
-          <li><strong>India's Climate Policy:</strong> <strong>SDGs</strong> + <strong>NAPCC</strong> (National Action Plan on Climate Change) and its major missions (Solar, Energy Efficiency, Water, Sustainable Agriculture, etc.).</li>
-          <li><strong>International Agreements:</strong> Earth Summit, UNFCCC, Montreal Protocol, Kyoto Protocol, CBD, Ramsar Convention, CWC, UNEP, CITES. <em>(See the Acts &amp; Treaties tab for the quick table.)</em></li>
-          <li><strong>Indian Environmental Acts:</strong> Wildlife Protection (1972), Water Act (1974), Forest Conservation (1980), Air Act (1981), Environment Protection (1986), Forest Rights Act (2006).</li>
+          <li>
+            <strong>Climate Change &amp; Global Warming:</strong>
+            <ul class="sub-list">
+              <li><strong>Greenhouse Effect:</strong> Gases like CO₂, CH₄ (methane), N₂O, and water vapour trap outgoing infrared radiation, keeping Earth habitable. Excess emissions from fossil fuels, deforestation, agriculture, and industry intensify this into <strong>global warming</strong>.</li>
+              <li><strong>Key Impacts:</strong> Rising sea levels, melting glaciers, extreme weather (heatwaves, floods, cyclones), coral bleaching, disrupted monsoons, lower crop yields, vector-borne diseases, and displacement of coastal/vulnerable communities.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Ozone Layer Depletion:</strong>
+            <ul class="sub-list">
+              <li><strong>Cause:</strong> Stratospheric ozone (O₃) shields Earth from harmful UV-B radiation. Man-made <strong>CFCs</strong> (chlorofluorocarbons), halons, and refrigerants release chlorine/bromine atoms that catalytically break down O₃ molecules (notably over Antarctica as the "ozone hole").</li>
+              <li><strong>Impacts:</strong> Higher skin cancer &amp; cataracts, weakened human immunity, damage to phytoplankton and aquatic food chains, and reduced plant productivity.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Acid Rain:</strong>
+            <ul class="sub-list">
+              <li><strong>Cause:</strong> SO₂ and NOₓ emitted from coal power plants, factories, and vehicles react with atmospheric water vapour to form sulfuric (H₂SO₄) and nitric (HNO₃) acids, falling as rain/snow/fog (pH &lt; 5.6).</li>
+              <li><strong>Impacts:</strong> Acidifies lakes/rivers (killing fish), leaches soil nutrients, damages forests, and corrodes buildings/monuments (e.g., yellowing of the <strong>Taj Mahal</strong>).</li>
+            </ul>
+          </li>
+          <li>
+            <strong>International Agreements &amp; Programmes:</strong>
+            <div class="pill-grid">
+              <div class="mini-card"><strong>Earth Summit (1992, Rio)</strong><span>Launched Agenda 21, sustainable development principles, UNFCCC, and CBD.</span></div>
+              <div class="mini-card"><strong>UNFCCC</strong><span>Global framework treaty to stabilize greenhouse gas concentrations and coordinate COP summits.</span></div>
+              <div class="mini-card"><strong>Montreal Protocol (1987)</strong><span>Most successful environmental treaty; phases out ozone-depleting substances (CFCs).</span></div>
+              <div class="mini-card"><strong>Kyoto Protocol (1997)</strong><span>Set legally binding GHG emission reduction targets for developed nations.</span></div>
+              <div class="mini-card"><strong>CBD</strong><span>Convention on Biological Diversity — conservation, sustainable use, and fair benefit-sharing.</span></div>
+              <div class="mini-card"><strong>Ramsar Convention (1971)</strong><span>Conservation and wise use of wetlands of international importance.</span></div>
+              <div class="mini-card"><strong>CITES</strong><span>Regulates/bans international trade in endangered wild animals and plants.</span></div>
+              <div class="mini-card"><strong>UNEP &amp; CWC</strong><span>UNEP leads global UN environmental action; CWC bans production/use of chemical weapons.</span></div>
+            </div>
+          </li>
+          <li>
+            <strong>Sustainable Development Goals (SDGs) &amp; India's NAPCC:</strong>
+            <ul class="sub-list">
+              <li><strong>SDGs (2015–2030):</strong> 17 UN global goals integrating environmental sustainability, climate action (SDG 13), clean water/energy, life on land/below water, and poverty reduction.</li>
+              <li><strong>NAPCC (National Action Plan on Climate Change, 2008):</strong> India's strategy built around <strong>8 National Missions</strong> — National Solar Mission, Enhanced Energy Efficiency, Sustainable Habitat, Water Mission, Sustaining the Himalayan Ecosystem, Green India, Sustainable Agriculture, and Strategic Knowledge for Climate Change.</li>
+            </ul>
+          </li>
         </ul>
+
+        <div class="callout">
+          <strong>Indian Environmental Legislation (Must-Memorize Years!)</strong>
+          <ul class="sub-list">
+            <li><strong>1972 — Wildlife Protection Act:</strong> Protects wild flora/fauna, bans hunting/poaching, establishes National Parks &amp; Sanctuaries.</li>
+            <li><strong>1974 — Water (Prevention &amp; Control of Pollution) Act:</strong> Prevents/controls water pollution; established CPCB &amp; SPCBs.</li>
+            <li><strong>1980 — Forest (Conservation) Act:</strong> Restricts diversion of forest land for non-forest activities without central approval.</li>
+            <li><strong>1981 — Air (Prevention &amp; Control of Pollution) Act:</strong> Controls air pollution &amp; emissions; expands Pollution Control Board mandate.</li>
+            <li><strong>1986 — Environment Protection Act (EPA):</strong> Umbrella act enacted after the Bhopal gas tragedy empowering the government to set standards and penalize polluters.</li>
+            <li><strong>2006 — Scheduled Tribes &amp; Other Traditional Forest Dwellers (Recognition of Forest Rights) Act:</strong> Recognizes land, livelihood, and community conservation rights of forest-dwelling tribes.</li>
+          </ul>
+        </div>
       </article>
 
-      <article class="card unit-card" id="unit-6" data-year="year2">
+      <!-- UNIT 6 -->
+      <article class="card unit-card" id="unit-6" data-unit-id="unit-6">
         <div class="unit-header">
           <div>
-            <span class="unit-tag">Unit 6 • 8L + 8P</span>
-            <h3>Biodiversity &amp; Conservation</h3>
+            <span class="unit-tag">Unit 6 • 8 Lectures + 8 Practicals • Weeks 1–4</span>
+            <h3>Biodiversity and Conservation</h3>
           </div>
           <label class="revised-toggle">
             <input type="checkbox" class="unit-check" data-unit="6" />
             <span>Revised</span>
           </label>
         </div>
+
         <ul class="notes-list">
-          <li><strong>3 Levels of Biodiversity:</strong> <strong>Genetic</strong> (within species), <strong>Species</strong> (variety of species), <strong>Ecosystem</strong> (variety of habitats).</li>
-          <li><strong>India's Status:</strong> Mega-biodiversity nation; biogeographic zones &amp; biodiversity hotspots; endemic &amp; endangered species categorized by the <strong>IUCN Red List</strong>.</li>
-          <li><strong>Values of Biodiversity:</strong> Ecological, economic, social, ethical, aesthetic, and informational; <strong>sacred groves</strong> (community-protected forest patches).</li>
-          <li><strong>Threats:</strong> Habitat loss/fragmentation, poaching, human-wildlife conflict, biological invasion (invasive species), current mass extinction crisis.</li>
-          <li><strong>Conservation Strategies:</strong>
+          <li>
+            <strong>Definition &amp; 3 Levels of Biological Diversity:</strong> Variability among all living organisms across land, air, and water:
             <ul class="sub-list">
-              <li><strong>In-situ (on-site):</strong> National Parks, Wildlife Sanctuaries, Biosphere Reserves.</li>
-              <li><strong>Ex-situ (off-site):</strong> Zoos, botanical gardens, seed/gene banks, captive breeding, plus reintroduction &amp; translocation.</li>
+              <li><strong>Genetic Diversity:</strong> Variation of genes within a single species (e.g., different varieties of rice or mango) — builds resilience to disease &amp; climate change.</li>
+              <li><strong>Species Diversity:</strong> Variety and relative abundance of species within a region.</li>
+              <li><strong>Ecosystem Diversity:</strong> Variety of habitats, biotic communities, and ecological processes (forests, wetlands, deserts, coral reefs).</li>
             </ul>
           </li>
-          <li><strong>4 Key Species Types:</strong>
+          <li>
+            <strong>India as a Mega-Biodiversity Nation:</strong>
+            <ul class="sub-list">
+              <li>One of the world's 17 mega-biodiverse countries due to diverse climate, topography, and coastlines.</li>
+              <li><strong>Biogeographic Zones:</strong> Divided into 10 distinct zones (e.g., Trans-Himalaya, Himalaya, Desert, Semi-Arid, Western Ghats, Deccan Peninsula, Gangetic Plain, North-East, Coasts, Islands).</li>
+              <li><strong>Biodiversity Hotspots:</strong> Regions rich in endemic species under severe threat. India spans 4 major hotspots: <em>Himalaya</em>, <em>Western Ghats</em>, <em>Indo-Burma</em>, and <em>Sundaland</em> (Nicobar Islands).</li>
+              <li><strong>Endemic vs. Endangered &amp; IUCN Red List:</strong> Endemic species occur nowhere else. The <strong>IUCN Red List</strong> classifies species by extinction risk: <em>Least Concern (LC), Near Threatened (NT), Vulnerable (VU), Endangered (EN), Critically Endangered (CR), Extinct in the Wild (EW), Extinct (EX)</em>.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Values of Biodiversity:</strong>
+            <ul class="sub-list">
+              <li><strong>Ecological:</strong> Nutrient cycling, pollination, soil fertility, climate stability.</li>
+              <li><strong>Economic:</strong> Food, timber, medicines, fibre, ecotourism, livelihoods.</li>
+              <li><strong>Social, Ethical &amp; Aesthetic:</strong> Cultural identity, moral right of species to exist, beauty &amp; recreation.</li>
+              <li><strong>Informational:</strong> Scientific research, genetic resources, and future discoveries.</li>
+              <li><strong>Sacred Groves:</strong> Traditional community-protected forest patches tied to religious/cultural beliefs (e.g., <em>Khasi hills</em> in Meghalaya, <em>Devarakadu</em> in Karnataka, <em>Orans</em> in Rajasthan) — vital refuges for rare plants.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Major Threats to Biodiversity:</strong>
+            <ul class="sub-list">
+              <li><strong>Habitat loss, degradation &amp; fragmentation:</strong> Leading cause — clearing forests/wetlands for farming, roads, dams, and cities.</li>
+              <li><strong>Poaching &amp; illegal wildlife trade:</strong> Driven by demand for skin, ivory, horns, and traditional medicine.</li>
+              <li><strong>Human-wildlife conflict:</strong> Crop raiding, livestock attacks, and retaliatory killings when habitats shrink.</li>
+              <li><strong>Biological invasion:</strong> Non-native invasive species (e.g., <em>Lantana camara</em>, <em>Water Hyacinth</em>, <em>Parthenium</em>) outcompete native flora/fauna.</li>
+              <li><strong>Current mass extinction crisis:</strong> Human-driven extinction rates far higher than natural background rates.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Conservation Strategies (In-situ vs. Ex-situ):</strong>
+            <ul class="sub-list">
+              <li><strong>In-situ (On-site — natural habitat):</strong> <strong>National Parks</strong> (strict protection, no human activity/grazing), <strong>Wildlife Sanctuaries</strong> (species-focused, limited regulated human use), and <strong>Biosphere Reserves</strong> (large landscapes with core, buffer &amp; transition zones balancing nature and communities).</li>
+              <li><strong>Ex-situ (Off-site — outside natural habitat):</strong> Zoos, botanical gardens, aquaria, seed/gene banks, cryopreservation, and captive breeding.</li>
+              <li><strong>Reintroduction &amp; Translocation:</strong> Returning captive-bred or relocated individuals to revive wild populations in safe habitats.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>4 Important Species Categories (Frequent Short Question!):</strong>
             <div class="pill-grid">
-              <div class="mini-card"><strong>Keystone</strong><span>Disproportionately large role in ecosystem balance</span></div>
-              <div class="mini-card"><strong>Flagship</strong><span>Iconic species used to rally public support (e.g., tiger)</span></div>
-              <div class="mini-card"><strong>Umbrella</strong><span>Protecting it protects many co-occurring species</span></div>
-              <div class="mini-card"><strong>Indicator</strong><span>Sensitive species signaling ecosystem health</span></div>
+              <div class="mini-card"><strong>Keystone Species</strong><span>Has a disproportionately large impact on ecosystem structure; losing it collapses the food web.</span></div>
+              <div class="mini-card"><strong>Flagship Species</strong><span>Charismatic, iconic species chosen to raise public awareness &amp; funding (e.g., Bengal tiger, panda).</span></div>
+              <div class="mini-card"><strong>Umbrella Species</strong><span>Needs a huge habitat; protecting it indirectly protects many other co-occurring species.</span></div>
+              <div class="mini-card"><strong>Indicator Species</strong><span>Highly sensitive to change; signals pollution or ecosystem health early (e.g., lichens, amphibians).</span></div>
             </div>
           </li>
-          <li><strong>Indian Projects &amp; Movements:</strong> Project Tiger, Project Elephant, Vulture breeding program, Project Great Indian Bustard, Crocodile conservation project, Silent Valley movement, Save Western Ghats movement.</li>
         </ul>
+
+        <div class="callout">
+          <strong>Key Indian Wildlife Projects &amp; Biodiversity Movements</strong>
+          <ul class="sub-list">
+            <li><strong>Project Tiger (1973):</strong> Dedicated reserves and anti-poaching efforts to save the Bengal tiger.</li>
+            <li><strong>Project Elephant (1992):</strong> Protects elephant populations, corridors, and reduces human-elephant conflict.</li>
+            <li><strong>Vulture Breeding Program:</strong> Captive breeding &amp; diclofenac ban to reverse catastrophic vulture decline.</li>
+            <li><strong>Project Great Indian Bustard:</strong> Focused protection for one of India's most critically endangered grassland birds.</li>
+            <li><strong>Crocodile Conservation Project:</strong> Captive breeding and release programs reviving gharial, mugger, and saltwater crocodiles.</li>
+            <li><strong>Silent Valley &amp; Save Western Ghats Movements:</strong> Grassroots protests safeguarding biodiverse evergreen forests and hills from destructive development.</li>
+          </ul>
+        </div>
       </article>
 
-      <article class="card unit-card" id="unit-7" data-year="year2">
+      <!-- UNIT 7 -->
+      <article class="card unit-card" id="unit-7" data-unit-id="unit-7">
         <div class="unit-header">
           <div>
-            <span class="unit-tag">Unit 7 • 6L + 7P</span>
-            <h3>Human Communities &amp; the Environment</h3>
+            <span class="unit-tag">Unit 7 • 6 Lectures + 7 Practicals • Weeks 10–15</span>
+            <h3>Human Communities and the Environment</h3>
           </div>
           <label class="revised-toggle">
             <input type="checkbox" class="unit-check" data-unit="7" />
             <span>Revised</span>
           </label>
         </div>
+
         <ul class="notes-list">
-          <li><strong>Population growth:</strong> Drives resource depletion, pollution, health strain, and higher <strong>carbon footprint</strong>.</li>
-          <li><strong>Resettlement &amp; Rehabilitation (R&amp;R):</strong> Addressing displacement of people affected by dams, mining, and development projects.</li>
-          <li><strong>Major Environmental Movements:</strong> Chipko, Appiko, <strong>Silent Valley</strong> (saved Kerala tropical rainforest from dam), <strong>Bishnois of Rajasthan</strong> (sacrificed lives to protect Khejri trees), <strong>Narmada Bachao Andolan</strong> (anti-displacement movement around Narmada dams).</li>
-          <li><strong>Environmental Justice:</strong> <strong>National Green Tribunal (NGT)</strong> — specialized fast-track body for environmental disputes &amp; compensation.</li>
-          <li><strong>Environmental Philosophy:</strong> Environmental ethics; role of religions and cultural practices in conservation.</li>
-          <li><strong>Communication &amp; Awareness:</strong> CNG vehicles in Delhi, Swachh Bharat Abhiyan, <strong>NEAC</strong> (National Environment Awareness Campaign), <strong>NGC</strong> (National Green Corps "Eco-club" programme).</li>
+          <li>
+            <strong>Human Population Growth &amp; Carbon Footprint:</strong>
+            <ul class="sub-list">
+              <li><strong>Impacts:</strong> Rapid population growth intensifies pressure on land, water, energy, and forests; increases waste, urban crowding, air/water pollution, malnutrition, and strain on healthcare/welfare systems.</li>
+              <li><strong>Carbon Footprint:</strong> Total greenhouse gas emissions (measured in CO₂ equivalents) caused directly or indirectly by an individual, organization, city, or country through energy, transport, food, and consumption.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Resettlement &amp; Rehabilitation (R&amp;R):</strong>
+            <ul class="sub-list">
+              <li><strong>Why it happens:</strong> Large development projects — dams, mining, highways, industrial zones — displace millions (disproportionately tribal &amp; rural communities).</li>
+              <li><strong>Key Challenges:</strong> Loss of land and traditional livelihoods, cultural disruption, inadequate compensation, poor housing/infrastructure at relocation sites, and loss of access to forest resources. Fair R&amp;R requires informed consent, land-for-land compensation, and livelihood restoration.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Environmental Justice &amp; National Green Tribunal (NGT):</strong>
+            <ul class="sub-list">
+              <li><strong>Environmental Justice:</strong> Fair distribution of environmental benefits and burdens — ensuring marginalized communities don't bear disproportionate pollution or displacement.</li>
+              <li><strong>National Green Tribunal (NGT, 2010):</strong> Specialized fast-track judicial body in India dedicated exclusively to environmental protection, forest conservation, enforcement of legal rights, and awarding relief/compensation for environmental damage (reduces burden on regular courts).</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Environmental Philosophy &amp; Ethics:</strong>
+            <ul class="sub-list">
+              <li><strong>Environmental Ethics:</strong> Moral relationship between humans and nature — shifting from <em>anthropocentric</em> (human-centered, nature as mere resource) to <em>ecocentric / biocentric</em> (all living beings &amp; ecosystems have intrinsic value).</li>
+              <li><strong>Role of Religions &amp; Cultural Practices:</strong> Many traditions promote reverence for rivers, forests, trees, and animals (e.g., sacred groves, worship of Peepal/Tulsi/Khejri, ahimsa/non-violence, avoiding waste), encouraging community-driven conservation long before modern laws.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Environmental Communication &amp; Public Awareness Case Studies:</strong>
+            <ul class="sub-list">
+              <li><strong>CNG Vehicles in Delhi:</strong> Court-mandated transition of public buses, taxis, and autos to Compressed Natural Gas (CNG) significantly lowered soot and particulate emissions in the late 1990s–2000s.</li>
+              <li><strong>Swachh Bharat Abhiyan:</strong> Nationwide sanitation, waste-management, and open-defecation-free awareness campaign linking hygiene to environmental health.</li>
+              <li><strong>NEAC (National Environment Awareness Campaign):</strong> Grassroots awareness drive run through NGOs, schools, and local groups using rallies, workshops, and street plays.</li>
+              <li><strong>NGC (National Green Corps) "Eco-club" Programme:</strong> Network of student Eco-clubs across schools/colleges promoting hands-on conservation, tree plantation, waste segregation, and green habits.</li>
+            </ul>
+          </li>
         </ul>
+
+        <div class="callout">
+          <strong>Major Indian Environmental Movements (Compare &amp; Contrast)</strong>
+          <ul class="sub-list">
+            <li><strong>Chipko Movement (1970s, Uttarakhand):</strong> Villagers (led notably by women &amp; Sunderlal Bahuguna) hugged trees to stop commercial logging in the Himalayas.</li>
+            <li><strong>Appiko Movement (1980s, Karnataka):</strong> Inspired by Chipko; local communities in the Western Ghats protected forests from felling and monoculture plantations.</li>
+            <li><strong>Silent Valley Movement (1970s–80s, Kerala):</strong> Citizen &amp; scientific protest that stopped a hydroelectric dam, preserving a rare tropical evergreen rainforest.</li>
+            <li><strong>Bishnois of Rajasthan (1730, Khejarli):</strong> Community led by Amrita Devi sacrificed lives hugging Khejri trees; enduring symbol of religious/cultural conservation ethics.</li>
+            <li><strong>Narmada Bachao Andolan (1985, Gujarat/MP/MH):</strong> Grassroots movement (associated with Medha Patkar) opposing large dam displacement without fair R&amp;R and environmental accountability.</li>
+          </ul>
+        </div>
       </article>
     </div>
 
@@ -295,7 +306,7 @@
     <section id="tablesSection" class="tables-section" hidden>
       <div class="year-heading">
         <h2>Acts, Treaties &amp; Exam Tips</h2>
-        <span class="year-pill">High-yield memory tables</span>
+        <span class="year-pill">Year 2 high-yield tables</span>
       </div>
 
       <article class="card">
@@ -307,11 +318,12 @@
             </thead>
             <tbody>
               <tr><td><strong>1972</strong></td><td>Wildlife Protection Act</td><td>Protects wild animals, birds, and plants; establishes protected areas.</td></tr>
-              <tr><td><strong>1974</strong></td><td>Water (Prevention &amp; Control of Pollution) Act</td><td>Controls water pollution; sets up Pollution Control Boards.</td></tr>
+              <tr><td><strong>1974</strong></td><td>Water (Prevention &amp; Control of Pollution) Act</td><td>Controls water pollution; sets up CPCB &amp; SPCBs.</td></tr>
               <tr><td><strong>1980</strong></td><td>Forest (Conservation) Act</td><td>Restricts diversion of forest land for non-forest use.</td></tr>
               <tr><td><strong>1981</strong></td><td>Air (Prevention &amp; Control of Pollution) Act</td><td>Prevents and controls air pollution across India.</td></tr>
               <tr><td><strong>1986</strong></td><td>Environment Protection Act</td><td>Umbrella act for environmental protection (post-Bhopal).</td></tr>
               <tr><td><strong>2006</strong></td><td>Forest Rights Act (ST &amp; OTFD)</td><td>Recognizes land and resource rights of forest-dwelling communities.</td></tr>
+              <tr><td><strong>2010</strong></td><td>National Green Tribunal (NGT) Act</td><td>Fast-track specialized tribunal for environmental justice &amp; disputes.</td></tr>
             </tbody>
           </table>
         </div>
@@ -325,14 +337,14 @@
               <tr><th>Agreement / Body</th><th>Focus</th></tr>
             </thead>
             <tbody>
-              <tr><td><strong>Earth Summit (1992)</strong></td><td>Rio summit launching global sustainable development agenda.</td></tr>
-              <tr><td><strong>UNFCCC</strong></td><td>Framework treaty to combat climate change.</td></tr>
-              <tr><td><strong>Montreal Protocol</strong></td><td>Phasing out ozone-depleting substances (CFCs).</td></tr>
-              <tr><td><strong>Kyoto Protocol</strong></td><td>Binding greenhouse gas emission cuts for developed nations.</td></tr>
-              <tr><td><strong>CBD</strong></td><td>Convention on Biological Diversity.</td></tr>
-              <tr><td><strong>Ramsar Convention</strong></td><td>Protection of wetlands of international importance.</td></tr>
+              <tr><td><strong>Ramsar Convention (1971)</strong></td><td>Protection and wise use of wetlands of international importance.</td></tr>
               <tr><td><strong>CITES</strong></td><td>Controlling international trade in endangered species.</td></tr>
-              <tr><td><strong>CWC</strong></td><td>Chemical Weapons Convention.</td></tr>
+              <tr><td><strong>Montreal Protocol (1987)</strong></td><td>Phasing out ozone-depleting substances (CFCs).</td></tr>
+              <tr><td><strong>Earth Summit (1992)</strong></td><td>Rio summit launching global sustainable development agenda.</td></tr>
+              <tr><td><strong>UNFCCC</strong></td><td>Framework treaty to combat climate change (COP summits).</td></tr>
+              <tr><td><strong>CBD</strong></td><td>Convention on Biological Diversity (conservation &amp; benefit sharing).</td></tr>
+              <tr><td><strong>Kyoto Protocol (1997)</strong></td><td>Binding greenhouse gas emission cuts for developed nations.</td></tr>
+              <tr><td><strong>CWC</strong></td><td>Chemical Weapons Convention (banning chemical weapons).</td></tr>
               <tr><td><strong>UNEP</strong></td><td>UN Environment Programme (global environmental agency).</td></tr>
             </tbody>
           </table>
@@ -342,9 +354,9 @@
       <article class="card callout-card">
         <h3>3 Fast Exam Tips</h3>
         <ol class="notes-list">
-          <li><strong>Know the Acts + Years</strong> (1972, 1974, 1980, 1981, 1986, 2006) — almost guaranteed short-answer marks.</li>
-          <li><strong>Keep 1-line examples ready</strong> for Indian movements, conservation projects, and treaties.</li>
-          <li><strong>Structure long answers:</strong> Definition → Causes/Components → Effects → Solutions / Case Study.</li>
+          <li><strong>Know the Acts + Years</strong> (1972, 1974, 1980, 1981, 1986, 2006, plus NGT 2010) — almost guaranteed short-answer marks.</li>
+          <li><strong>Keep 1-line examples ready</strong> for Indian movements (Chipko, Appiko, Silent Valley, Bishnois, NBA) and wildlife projects.</li>
+          <li><strong>Structure long answers:</strong> Definition → Causes/Components → Impacts/Threats → Policies/Conservation/Case Study.</li>
         </ol>
       </article>
     </section>
@@ -352,8 +364,8 @@
     <!-- Interactive Flashcards -->
     <section id="flashcardsSection" class="flashcards-section" hidden>
       <div class="year-heading">
-        <h2>Quick Flashcards</h2>
-        <span class="year-pill" id="cardCounter">Card 1 of 12</span>
+        <h2>Year 2 Flashcards</h2>
+        <span class="year-pill" id="cardCounter">Card 1 of 15</span>
       </div>
 
       <div class="flashcard-stage">
@@ -388,7 +400,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>Source: University of Delhi • Appendix-134 (A.C. 03.08.2022) • UGCF 2022</span>
+      <span>Source: University of Delhi • Appendix-134 (A.C. 03.08.2022) • Year 2 (Units 5–7)</span>
       <span>Built for quick exam revision.</span>
     </div>
   </footer>
